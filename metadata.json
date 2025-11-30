@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Smart Scanner",
+  "description": "A barcode scanning application that uses Google Gemini to identify products and logs them to Google Sheets via Webhook or CSV export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
